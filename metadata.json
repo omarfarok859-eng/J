@@ -1,0 +1,6 @@
+{
+  "name": "TorVPN",
+  "description": "A secure VPN application that routes your Android internet traffic through the Tor Network.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,22 @@
+<resources>
+    <string name="app_name">TorVPN</string>
+    <string name="vpn_service_label">TorVPN Service</string>
+    <string name="connect">Connect</string>
+    <string name="disconnect">Disconnect</string>
+    <string name="status_disconnected">Disconnected</string>
+    <string name="status_connecting">Connecting to Tor Network...</string>
+    <string name="status_connected">Connected to Tor Network</string>
+    <string name="status_error">Connection Error</string>
+    <string name="ip_address_label">Your IP Address:</string>
+    <string name="country_label">Location Country:</string>
+    <string name="guard_node">Guard Node:</string>
+    <string name="exit_node">Exit Node:</string>
+    <string name="speed_ping">Ping: %1$d ms</string>
+    <string name="data_stats">Sent: %1$s | Received: %2$s</string>
+    <string name="split_tunneling">Split Tunneling</string>
+    <string name="split_tunneling_desc">Select which apps bypass or route through TorVPN.</string>
+    <string name="kill_switch">Kill Switch</string>
+    <string name="kill_switch_desc">Block connection if TorVPN is disconnected.</string>
+    <string name="always_on">Always-On VPN</string>
+    <string name="dns_leak_protection">DNS Leak Protection</string>
+</resources>
